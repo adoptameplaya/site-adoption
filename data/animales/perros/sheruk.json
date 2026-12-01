@@ -24,7 +24,8 @@
     "/img/animales/sheruk-d7j5c.jpg",
     "/img/animales/sheruk.jpg"
   ],
-  "urgente": true,
+  "urgente": false,
+  "adoptado": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
