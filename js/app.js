@@ -683,6 +683,8 @@ function pintarApoyo() {
   $('#wa-deseos').href = enlaceWA(t('wa.deseos'));
   $('#wa-voluntario').href = enlaceWA(t('wa.voluntario'));
   $('#wa-hogar').href = enlaceWA(t('wa.hogar'));
+  $('#wa-fly').href = enlaceWA(t('wa.fly'));
+  $('#wa-crate').href = enlaceWA(t('wa.crate'));
   $('#hogar-web').href = `cuestionario.html?especie=hogar&lang=${IDIOMA}`;
   const pdfHogar = CONFIG.solicitud?.formularios?.hogar?.[IDIOMA] || '';
   $('#hogar-pdf').hidden = !pdfHogar;

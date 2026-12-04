@@ -649,6 +649,49 @@ p{margin:0}
 .apoyo__titulo + .apoyo__sub + .apoyo__rejilla{margin-top:28px}
 .deseos{margin-top:clamp(44px,6vw,68px)}
 
+/* ---- Fly Angel / Crate Angel : deux bandeaux pleine largeur, texte + « carte d'embarquement ».
+        Le second est en miroir (carte à gauche) et son trajet est inversé (Canada → Cancún). ---- */
+.medio--fly .medio__icono{background:var(--blanco)}
+.fly{
+  margin-top:clamp(16px,2.2vw,24px);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,3.4vw,44px);align-items:center;
+  padding:clamp(22px,3vw,34px);
+}
+.apoyo__sub + .fly{margin-top:28px}
+.fly__texto{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.fly__texto .medio__icono{margin-bottom:2px}
+.fly__etiqueta{font-weight:800;font-size:1.02rem;color:var(--tinta);margin-top:-6px}
+.fly__texto .btn{margin-top:6px}
+@media (max-width:860px){.fly{grid-template-columns:1fr}.fly__texto .btn{width:100%}}
+@media (min-width:861px){
+  .fly--inv{grid-template-columns:.95fr 1.05fr}
+  .fly--inv .pase{order:-1;transform:rotate(-1.2deg)}
+}
+
+.pase{
+  background:var(--blanco);border:var(--borde);border-radius:var(--r-md);overflow:hidden;
+  box-shadow:var(--sombra-dura);transform:rotate(1.2deg);
+}
+.pase__cab{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:12px 18px;background:var(--naranja);border-bottom:var(--borde);
+  font-family:var(--display);font-weight:800;font-size:1.02rem;
+}
+.pase__cab svg{width:30px;height:30px;flex:none}
+.pase__pasos{list-style:none;margin:0;padding:6px 18px 4px;counter-reset:p}
+.pase__pasos li{
+  counter-increment:p;position:relative;padding:14px 0 14px 50px;
+  border-bottom:2px dashed var(--tinta-40);
+}
+.pase__pasos li::before{
+  content:counter(p);position:absolute;left:0;top:13px;width:34px;height:34px;border-radius:50%;
+  background:var(--arena);border:2px solid var(--tinta);display:grid;place-items:center;
+  font-family:var(--display);font-weight:800;font-size:1rem;
+}
+.pase__pasos strong{display:block;font-family:var(--display);font-size:1.12rem;line-height:1.15}
+.pase__pasos span{display:block;color:var(--tinta-60);font-size:.93rem;margin-top:2px}
+.pase__nota{margin:0;padding:12px 18px 16px;font-size:.88rem;font-weight:700;color:var(--tinta-60)}
+
 
 /* ---- Pied de page centré sur mobile : trois colonnes empilées alignées
         à gauche donnaient un bloc bancal sur un écran étroit. ---- */
