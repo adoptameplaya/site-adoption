@@ -2,7 +2,7 @@
   "orden": 999,
   "id": "bombi",
   "nombre": "BOMBI",
-  "edad": 2,
+  "edad": 1,
   "edad_unidad": "anos",
   "sexo": "hembra",
   "peso_kg": 13,
@@ -25,7 +25,9 @@
     "historia": "Fue rescatada por los bomberos, quienes la encontraron completamente sola y embarazada en la calle.",
     "caracter": [
       "Enérgica",
-      "Protectora"
+      "Protectora",
+      "Juguetona",
+      "Curiosa"
     ]
   },
   "en": {
@@ -33,7 +35,9 @@
     "historia": "She was rescued by firefighters, who found her all alone and pregnant on the street.",
     "caracter": [
       "Energetic",
-      "Protective"
+      "Protective",
+      "Playful",
+      "Curious"
     ]
   }
 }
