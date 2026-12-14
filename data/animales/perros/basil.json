@@ -5,6 +5,10 @@
   "edad": 2,
   "edad_unidad": "anos",
   "sexo": "hembra",
+  "edad_texto": {
+    "es": "1.5 anos",
+    "en": "1.5 years"
+  },
   "peso_kg": 15,
   "tamano": "mediano",
   "energia": "alta",
