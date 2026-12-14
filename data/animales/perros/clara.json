@@ -1,0 +1,30 @@
+{
+  "orden": 999,
+  "id": "clara",
+  "nombre": "CLARA",
+  "edad": 2,
+  "edad_unidad": "anos",
+  "sexo": "hembra",
+  "peso_kg": 0,
+  "tamano": "",
+  "energia": "",
+  "fotos": [
+    "/img/animales/clara-ptnif.jpg",
+    "/img/animales/clara-o1w1v.jpg",
+    "/img/animales/clara-5xx8f.jpg",
+    "/img/animales/clara-w6quc.jpg"
+  ],
+  "urgente": false,
+  "borrador": true,
+  "esterilizado": true,
+  "vacunado": true,
+  "desparasitado": true,
+  "cartilla": true,
+  "microchip": false,
+  "es": {
+    "resumen": "",
+    "historia": "",
+    "caracter": []
+  },
+  "en": {}
+}
