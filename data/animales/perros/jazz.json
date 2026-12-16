@@ -2,29 +2,40 @@
   "orden": 999,
   "id": "jazz",
   "nombre": "JAZZ",
-  "edad": 2,
+  "edad": 1,
   "edad_unidad": "anos",
-  "sexo": "",
-  "peso_kg": 0,
-  "tamano": "",
-  "energia": "",
+  "sexo": "hembra",
+  "peso_kg": 12,
+  "tamano": "mediano",
+  "energia": "media",
   "fotos": [
     "/img/animales/jazz-0p3sf.jpg",
-    "/img/animales/jazz-mpbsp.jpg",
+    "/img/animales/jazz-ae0dk.jpg",
     "/img/animales/jazz-vuigv.jpg",
-    "/img/animales/jazz-ae0dk.jpg"
+    "/img/animales/jazz-mpbsp.jpg"
   ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
-    "historia": "",
-    "caracter": []
+    "resumen": "Pronto más información",
+    "historia": "Fue rescatada, junto con otros 8 perros, de una persona que acumulaba perros; todos ellos presentaban bajo peso, deshidratación e infestación de garrapatas.",
+    "caracter": [
+      "Juguetona",
+      "Sociable",
+      "Amistosa"
+    ]
   },
-  "en": {}
+  "en": {
+    "resumen": "More information coming soon",
+    "historia": "She was rescued, along with 8 other dogs, from a person who hoarded dogs; they were all underweight, dehydrated, and infested with ticks.",
+    "caracter": [
+      "Playful",
+      "Sociable",
+      "Friendly"
+    ]
+  }
 }
