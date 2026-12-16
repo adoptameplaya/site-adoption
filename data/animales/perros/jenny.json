@@ -5,9 +5,9 @@
   "edad": 3,
   "edad_unidad": "anos",
   "sexo": "hembra",
-  "peso_kg": 0,
-  "tamano": "",
-  "energia": "",
+  "peso_kg": 13,
+  "tamano": "mediano",
+  "energia": "media",
   "fotos": [
     "/img/animales/jenny-1g08r.jpg",
     "/img/animales/jenny-95ra8.jpg"
@@ -20,9 +20,12 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
-    "historia": "",
+    "resumen": "Pronto más información",
+    "historia": "Fue rescatada, junto con otros 8 perros, de una persona que acumulaba perros; todos ellos presentaban bajo peso, deshidratación e infestación de garrapatas.",
     "caracter": []
   },
-  "en": {}
+  "en": {
+    "resumen": "More information coming soon",
+    "historia": "She was rescued, along with 8 other dogs, from a person who hoarded dogs; they were all underweight, dehydrated, and infested with ticks."
+  }
 }
