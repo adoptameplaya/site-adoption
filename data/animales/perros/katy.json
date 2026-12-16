@@ -2,12 +2,12 @@
   "orden": 999,
   "id": "katy",
   "nombre": "KATY",
-  "edad": null,
-  "edad_unidad": "anos",
-  "sexo": "",
-  "peso_kg": 0,
-  "tamano": "",
-  "energia": "",
+  "edad": 10,
+  "edad_unidad": "meses",
+  "sexo": "hembra",
+  "peso_kg": 10,
+  "tamano": "mediano",
+  "energia": "media",
   "fotos": [
     "/img/animales/katy-fjwtg.jpg",
     "/img/animales/katy-9fkcj.jpg",
@@ -15,16 +15,25 @@
     "/img/animales/katy-twdn3.jpg"
   ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
-    "historia": "",
-    "caracter": []
+    "resumen": "Katy es todavía una cachorrita con toda la vida por delante; merece crecer en un entorno familiar, rodeada de mucho amor.",
+    "historia": "Fue rescatada, junto con otros 8 perros, de una persona que acumulaba perros; todos ellos presentaban bajo peso, deshidratación e infestación de garrapatas.",
+    "caracter": [
+      "Juguetona",
+      "Sociable"
+    ]
   },
-  "en": {}
+  "en": {
+    "resumen": "Katy is still a puppy with her whole life ahead of her; she deserves to grow up in a family environment, surrounded by lots of love.",
+    "historia": "She was rescued, along with 8 other dogs, from a person who hoarded dogs; they were all underweight, dehydrated, and infested with ticks.",
+    "caracter": [
+      "Playful",
+      "Sociable"
+    ]
+  }
 }
