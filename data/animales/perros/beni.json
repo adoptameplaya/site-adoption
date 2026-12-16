@@ -2,10 +2,10 @@
   "orden": 999,
   "id": "beni",
   "nombre": "BENI",
-  "edad": 11,
+  "edad": 6,
   "edad_unidad": "meses",
   "sexo": "macho",
-  "peso_kg": 8,
+  "peso_kg": 10,
   "tamano": "chico",
   "energia": "media",
   "fotos": [
@@ -23,10 +23,19 @@
   "es": {
     "resumen": "Pronto más información",
     "historia": "Fue rescatado, junto con otros 8 perros, de una persona que acumulaba perros; todos ellos presentaban bajo peso, deshidratación e infestación de garrapatas.",
-    "caracter": []
+    "caracter": [
+      "Juguetón",
+      "Amistoso",
+      "Activo"
+    ]
   },
   "en": {
     "resumen": "More information coming soon",
-    "historia": "He was rescued, along with 8 other dogs, from a person who hoarded dogs; they were all underweight, dehydrated, and infested with ticks."
+    "historia": "He was rescued, along with 8 other dogs, from a person who hoarded dogs; they were all underweight, dehydrated, and infested with ticks.",
+    "caracter": [
+      "Playful",
+      "Friendly",
+      "Active"
+    ]
   }
 }
