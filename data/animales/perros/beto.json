@@ -2,27 +2,29 @@
   "orden": 999,
   "id": "beto",
   "nombre": "BETO",
-  "edad": null,
+  "edad": 1,
   "edad_unidad": "anos",
   "sexo": "macho",
-  "peso_kg": 0,
-  "tamano": "",
-  "energia": "",
+  "peso_kg": 10,
+  "tamano": "mediano",
+  "energia": "media",
   "fotos": [
     "/img/animales/beto-cbbt9.jpg",
     "/img/animales/beto-pp41q.jpg"
   ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
-    "historia": "",
+    "resumen": "Pronto más información",
+    "historia": "Fue rescatado, junto con otros 8 perros, de una persona que acumulaba perros; todos ellos presentaban bajo peso, deshidratación e infestación de garrapatas.",
     "caracter": []
   },
-  "en": {}
+  "en": {
+    "resumen": "More information coming soon",
+    "historia": "He was rescued, along with 8 other dogs, from a person who hoarded dogs; they were all underweight, dehydrated, and infested with ticks."
+  }
 }
