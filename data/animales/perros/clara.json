@@ -5,26 +5,35 @@
   "edad": 2,
   "edad_unidad": "anos",
   "sexo": "hembra",
-  "peso_kg": 0,
-  "tamano": "",
-  "energia": "",
+  "peso_kg": 15,
+  "tamano": "mediano",
+  "energia": "media",
   "fotos": [
     "/img/animales/clara-ptnif.jpg",
     "/img/animales/clara-o1w1v.jpg",
-    "/img/animales/clara-5xx8f.jpg",
-    "/img/animales/clara-w6quc.jpg"
+    "/img/animales/clara-w6quc.jpg",
+    "/img/animales/clara-5xx8f.jpg"
   ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
-    "historia": "",
-    "caracter": []
+    "resumen": "Pronto más información",
+    "historia": "Pronto más información",
+    "caracter": [
+      "Sociable",
+      "Amistosa"
+    ]
   },
-  "en": {}
+  "en": {
+    "resumen": "More information coming soon",
+    "historia": "More information coming soon",
+    "caracter": [
+      "Sociable",
+      "Friendly"
+    ]
+  }
 }
