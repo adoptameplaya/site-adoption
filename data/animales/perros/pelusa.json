@@ -1,0 +1,32 @@
+{
+  "orden": 999,
+  "id": "pelusa",
+  "nombre": "PELUSA",
+  "edad": null,
+  "edad_unidad": "anos",
+  "sexo": "hembra",
+  "edad_texto": {
+    "es": "1.5 ANOS",
+    "en": "1.5 years"
+  },
+  "peso_kg": 16,
+  "tamano": "",
+  "energia": "",
+  "fotos": [],
+  "urgente": false,
+  "borrador": true,
+  "esterilizado": true,
+  "vacunado": true,
+  "desparasitado": true,
+  "cartilla": true,
+  "microchip": false,
+  "es": {
+    "resumen": "Pronto más información",
+    "historia": "Fue encontrada en la calle, sangrando por la nariz; desde entonces, ha recibido atención médica, ha sido bañada y rapada, y ahora está lista para una nueva vida.",
+    "caracter": []
+  },
+  "en": {
+    "resumen": "More information coming soon",
+    "historia": "She was found on the street, bleeding from her nose; since then, she has received medical attention, has been bathed and groomed, and is now ready for a new life."
+  }
+}
