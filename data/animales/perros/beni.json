@@ -2,12 +2,12 @@
   "orden": 999,
   "id": "beni",
   "nombre": "BENI",
-  "edad": null,
-  "edad_unidad": "anos",
+  "edad": 11,
+  "edad_unidad": "meses",
   "sexo": "macho",
-  "peso_kg": 0,
-  "tamano": "",
-  "energia": "",
+  "peso_kg": 8,
+  "tamano": "chico",
+  "energia": "media",
   "fotos": [
     "/img/animales/beni-7hl5w.jpg",
     "/img/animales/beni-f7vlm.jpg",
@@ -15,16 +15,18 @@
     "/img/animales/beni-h1xe2.jpg"
   ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
-    "historia": "",
+    "resumen": "Pronto más información",
+    "historia": "Fue rescatado, junto con otros 8 perros, de una persona que acumulaba perros; todos ellos presentaban bajo peso, deshidratación e infestación de garrapatas.",
     "caracter": []
   },
-  "en": {}
+  "en": {
+    "resumen": "More information coming soon",
+    "historia": "He was rescued, along with 8 other dogs, from a person who hoarded dogs; they were all underweight, dehydrated, and infested with ticks."
+  }
 }
