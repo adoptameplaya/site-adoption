@@ -6,22 +6,26 @@
   "edad_unidad": "anos",
   "sexo": "macho",
   "peso_kg": 10,
-  "tamano": "",
-  "energia": "",
-  "fotos": [],
+  "tamano": "mediano",
+  "energia": "media",
+  "fotos": [
+    "/img/animales/sonic-j5ah2.jpg",
+    "/img/animales/sonic-levms.jpg",
+    "/img/animales/sonic-pmcqi.jpg"
+  ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
+    "resumen": "Pronto más información",
     "historia": "Fue rescatado despues de un ataque de puercoespin",
     "caracter": []
   },
   "en": {
+    "resumen": "More information coming soon",
     "historia": "He was rescued after a porcupine attack."
   }
 }
