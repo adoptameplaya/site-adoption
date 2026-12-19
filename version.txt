@@ -1,0 +1,4 @@
+commit=36846de
+mode=produccion
+destino=o2switch
+construit=2026-12-19T20:29:51Z
