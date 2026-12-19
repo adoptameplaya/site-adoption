@@ -2,7 +2,7 @@
   "orden": 999,
   "id": "pelusa",
   "nombre": "PELUSA",
-  "edad": null,
+  "edad": 0,
   "edad_unidad": "anos",
   "sexo": "hembra",
   "edad_texto": {
@@ -10,11 +10,14 @@
     "en": "1.5 years"
   },
   "peso_kg": 16,
-  "tamano": "",
-  "energia": "",
-  "fotos": [],
+  "tamano": "mediano",
+  "energia": "media",
+  "fotos": [
+    "/img/animales/pelusa-6sv1m.jpg",
+    "/img/animales/pelusa-vanpy.jpg",
+    "/img/animales/pelusa-67b6i.jpg"
+  ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
