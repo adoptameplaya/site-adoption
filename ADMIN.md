@@ -209,7 +209,7 @@ Pas de `includeSubDomains` (le site n'a pas besoin d'imposer HTTPS aux sous-doma
 | `/home/cupa8096/secrets-adoptameplaya.php` | **créé à la main**, hors dépôt et hors dossier web |
 | `.htaccess` | HTTPS forcé, adresses `/api/…`, cache (les JSON ne sont jamais mis en cache) |
 | `admin/.htaccess` | en-têtes de sécurité du panel : seuls ses propres scripts peuvent s'y exécuter |
-| `data/cuestionario.json` | questions d'adoption **chiens (44) et chats (36)** et questionnaire de **famille d'accueil « hogar » (34, 9 sections)**, ES et EN. Pas modifiable depuis le panel : se change dans ce fichier. Le build refuse un numéro en double ou une traduction manquante. Types : `texto`, `largo`, `sino` (Sí/No + commentaire, `ph` = texte du champ commentaire), `multi` (cases à cocher : `opciones` [{es,en}], `opcional`: true si on peut n'en cocher aucune) |
+| `data/cuestionario.json` | questions d'adoption **chiens (46) et chats (38)** et questionnaire de **famille d'accueil « hogar » (36, 9 sections)**, ES et EN. Pas modifiable depuis le panel : se change dans ce fichier. Le build refuse un numéro en double ou une traduction manquante. Types : `texto`, `largo`, `sino` (Sí/No seulement, sans zone de texte ; `opcional`: true si on peut ne pas répondre ; `ph` = ajoute une zone de commentaire, utilisé uniquement par la question 25 « hogar » qui demande une date), `multi` (cases à cocher : `opciones` [{es,en}], `opcional`: true si on peut n'en cocher aucune) |
 | `formularios/*.pdf` | les 4 PDF remplissables (chien/chat × ES/EN) joints à l'e-mail automatique. Ceux des chats sont **générés** depuis `data/cuestionario.json` (voir ci-dessous) |
 | `herramientas/crear-pdf-cuestionario.py`, `herramientas/fuentes/`, `herramientas/sello-adopta-me.png` | générateur de ces PDF, polices Poppins (licence SIL OFL) et sello du logo |
 | `herramientas/servir-vista-previa.py` | sert `dist/preprod` sur http://127.0.0.1:8124 pour vérifier le site avant publication |
@@ -318,9 +318,9 @@ une demande a été perdue. Les formulaires (questionnaire adoption, questionnai
 
 - Page : `cuestionario.html?especie=hogar` (même page que l'adoption, pilotée par le bloc `hogar` de `data/cuestionario.json`) ; pas de champ « ¿Para qué peludo? ».
   Mêmes pied de page, déclaration, lieu, e-mail et envoi (FormSubmit, tout dans un seul champ texte « Cuestionario ») ; objet « Cuestionario de hogar temporal — Nom ».
-  Les cases à cocher (questions 16 et 22) sont recopiées dans le texte de l'e-mail (« > [x] option »).
+  Les cases à cocher (questions 18 et 24) sont recopiées dans le texte de l'e-mail (« > [x] option »).
 - Accès : carte « Hogar temporal » de l'accueil (bouton « Rellenar el cuestionario de hogar temporal », bouton PDF dès que `solicitud.formularios.hogar` existe
-  dans `data/config.json`, et lien WhatsApp). Source : Word « Cuestionario_Hogar_Temporal_Foster_last.docx » (34 questions) ; la question 23 fusionne « flexibilité » et
+  dans `data/config.json`, et lien WhatsApp). Source : Word « Cuestionario_Hogar_Temporal_Foster_last.docx » (34 questions) ; la question 25 fusionne « flexibilité » et
   « date limite » (le commentaire reçoit la date) ; textes ES repris du Word (fautes corrigées : « situation » → « situación », « tomarnos fotos » → « tomar y enviarnos fotos ») ;
   l'anglais est une traduction à faire relire.
 - L'avis de confidentialité mentionne ce questionnaire (données, finalité, conservation).

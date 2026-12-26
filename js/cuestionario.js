@@ -38,13 +38,17 @@ function campo(p) {
   const etiqueta = esc(p[IDIOMA] || p.es);
 
   if (p.tipo === 'sino') {
-    return `<div class="cue-p" data-q="${id}">
+    /* Sí / No y nada más. Solo una pregunta (hogar, nº 25) pide además una fecha : lleva «ph» y conserva su campo de texto.
+       «opcional» : se puede dejar en blanco (p. ej. «si ya tienes mascota(s)…» cuando no se tiene ninguna). */
+    const req = p.opcional ? '' : ' required';
+    const comentario = p.ph
+      ? `<input class="cue-comentario" name="${id}_c" placeholder="${esc(p.ph[IDIOMA] || p.ph.es)}">` : '';
+    return `<div class="cue-p" data-q="${id}"${p.opcional ? ' data-opcional' : ''}>
       <p class="cue-p__label"><span class="cue-p__n">${p.n}</span>${etiqueta}</p>
       <div class="cue-sino">
-        <label class="cue-sino__op"><input type="radio" name="${id}" value="si" required><span>${esc(t('cue.si'))}</span></label>
-        <label class="cue-sino__op"><input type="radio" name="${id}" value="no" required><span>${esc(t('cue.no'))}</span></label>
-      </div>
-      <input class="cue-comentario" name="${id}_c"${p.ph ? '' : ' data-i18n-attr="placeholder:cue.comentario"'} placeholder="${esc(p.ph ? (p.ph[IDIOMA] || p.ph.es) : t('cue.comentario'))}">
+        <label class="cue-sino__op"><input type="radio" name="${id}" value="si"${req}><span>${esc(t('cue.si'))}</span></label>
+        <label class="cue-sino__op"><input type="radio" name="${id}" value="no"${req}><span>${esc(t('cue.no'))}</span></label>
+      </div>${comentario}
     </div>`;
   }
 
@@ -129,7 +133,7 @@ function textoCuestionario() {
         lineas.push(`${p.n}. ${etiqueta}`, ...(marcadas.length ? marcadas.map(m => `   > [x] ${m}`) : ['   > —']));
       } else if (p.tipo === 'sino') {
         const sel = $(`input[name="${id}"]:checked`);
-        const com = $(`input[name="${id}_c"]`).value.trim();
+        const com = $(`input[name="${id}_c"]`)?.value.trim() || '';
         lineas.push(`${p.n}. ${etiqueta}`,
                     `   > ${sel ? t(sel.value === 'si' ? 'cue.si' : 'cue.no') : '—'}${com ? ` · ${com}` : ''}`);
       } else {
@@ -195,7 +199,7 @@ function conectarEnvio() {
       return;
     }
 
-    /* Tout part dans un seul champ texte : 44 réponses en champs séparés
+    /* Tout part dans un seul champ texte : des dizaines de réponses en champs séparés
        donneraient un e-mail illisible, et des noms de champs accentués
        nous ont déjà coûté une auto-réponse perdue. */
     const nombre = $('#q01').value.trim();
@@ -312,7 +316,7 @@ async function iniciar() {
     localStorage.setItem('idioma', IDIOMA);
     const u = new URL(location.href);
     u.searchParams.set('lang', IDIOMA);
-    location.replace(u.href);     // rechargement : 44 questions à retraduire
+    location.replace(u.href);     // rechargement : toutes les questions sont à retraduire
   }));
 }
 

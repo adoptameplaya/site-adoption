@@ -249,9 +249,10 @@ class Documento:
             self.texto(88, ult - 23, self.t["si"], "P-Regular", 9, MARRON)
             self.casilla(nombre, "no", 130, ult - 26)
             self.texto(146, ult - 23, self.t["no"], "P-Regular", 9, MARRON)
-            self.texto(192, ult - 23, self.t["comentario"], "P-Regular", 8, GRIS)
-            x = 192 + ancho(self.t["comentario"], "P-Regular", 8) + 6
-            self.campo(nombre + "_comentario", x, ult - 29.6, 561.6 - x, 19.2, tam=9)
+            if q.get("ph"):                  # solo la pregunta 25 de «hogar» (pide una fecha) conserva su campo de texto
+                self.texto(192, ult - 23, self.t["comentario"], "P-Regular", 8, GRIS)
+                x = 192 + ancho(self.t["comentario"], "P-Regular", 8) + 6
+                self.campo(nombre + "_comentario", x, ult - 29.6, 561.6 - x, 19.2, tam=9)
         else:
             h = self.altura(q)
             self.campo(nombre, 72.4, ult - 10.4 - h, 489.2, h, multilinea=q["tipo"] == "largo")

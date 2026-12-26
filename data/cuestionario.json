@@ -1,5 +1,5 @@
 {
-  "_leeme": "Questionnaire d'adoption, transposé du PDF d'Adopta Me Playa. Modifier une question ici la change sur la page web dans les deux langues. tipo : texto (réponse courte), largo (zone de texte), sino (Sí/No + commentaire), ph (texte du champ commentaire d'une question sino, facultatif), multi (cases à cocher : « opciones » [{es,en}], « opcional »: true si on peut n'en cocher aucune). Le bloc « hogar » est le questionnaire de FAMILLE D'ACCUEIL (hogar temporal), en plus de « perro » et « gato ».",
+  "_leeme": "Questionnaire d'adoption, transposé du PDF d'Adopta Me Playa. Modifier une question ici la change sur la page web dans les deux langues. tipo : texto (réponse courte), largo (zone de texte), sino (Sí/No, sans zone de texte ; « opcional »: true si on peut ne pas répondre, ex. « si tu as déjà un chien… » ; « ph » = texte d'une zone de commentaire à ajouter sous le Sí/No, seulement pour la question 25 « hogar » qui demande une date), multi (cases à cocher : « opciones » [{es,en}], « opcional »: true si on peut n'en cocher aucune). Le bloc « hogar » est le questionnaire de FAMILLE D'ACCUEIL (hogar temporal), en plus de « perro » et « gato ».",
   "perro": {
     "intro": {
       "es": "Gracias por querer darle un hogar. Responde con calma y sinceridad: no hay respuestas buenas o malas, solo nos ayudan a encontrar la mejor familia para cada animal.",
@@ -149,23 +149,37 @@
           {
             "n": 20,
             "tipo": "largo",
-            "es": "¿Actualmente tienes otras mascotas? Especifica cuáles, cómo se llevan con otros animales y si están esterilizadas.",
-            "en": "Do you currently have other pets? Specify which ones, how they get along with other animals and whether they are spayed/neutered."
+            "es": "¿Actualmente tienes otras mascotas? Especifica cuáles y cómo se llevan con otros animales.",
+            "en": "Do you currently have other pets? Specify which ones and how they get along with other animals."
           },
           {
             "n": 21,
+            "tipo": "sino",
+            "opcional": true,
+            "es": "Si ya tienes mascota(s), ¿está(n) esterilizada(s)?",
+            "en": "If you already have pets, are they spayed/neutered?"
+          },
+          {
+            "n": 22,
+            "tipo": "sino",
+            "opcional": true,
+            "es": "Si ya tienes mascota(s), ¿está(n) vacunada(s) y al día con sus vacunas?",
+            "en": "If you already have pets, are they vaccinated and up to date on their vaccines?"
+          },
+          {
+            "n": 23,
             "tipo": "largo",
             "es": "¿Has convivido antes con perros medianos o grandes? ¿Cuáles?",
             "en": "Have you lived with medium or large dogs before? Which ones?"
           },
           {
-            "n": 22,
+            "n": 24,
             "tipo": "largo",
             "es": "¿Conoces los gastos aproximados de una mascota (alimento, vacunas, desparasitación, veterinario)? Danos una estimación del costo mensual.",
             "en": "Do you know the approximate costs of a pet (food, vaccines, deworming, vet)? Give us an estimate of the monthly cost."
           },
           {
-            "n": 23,
+            "n": 25,
             "tipo": "largo",
             "es": "¿Qué tipo de alimentación consideras adecuada para un perro? ¿De qué marca?",
             "en": "What kind of food do you consider appropriate for a dog? Which brand?"
@@ -178,19 +192,19 @@
         "en": "Training and behavior",
         "preguntas": [
           {
-            "n": 24,
+            "n": 26,
             "tipo": "largo",
             "es": "¿Qué harías si el perro rompe algo, ladra mucho o hace destrozos por ansiedad?",
             "en": "What would you do if the dog breaks something, barks a lot or is destructive due to anxiety?"
           },
           {
-            "n": 25,
+            "n": 27,
             "tipo": "sino",
             "es": "¿Estás dispuesto/a (y puedes económicamente) a invertir en entrenamiento o asesoría conductual si fuera necesario?",
             "en": "Are you willing (and financially able) to invest in training or behavioral advice if needed?"
           },
           {
-            "n": 26,
+            "n": 28,
             "tipo": "largo",
             "es": "¿Qué métodos usarías para educarlo?",
             "en": "What methods would you use to train the dog?"
@@ -203,19 +217,19 @@
         "en": "Health and care",
         "preguntas": [
           {
-            "n": 27,
+            "n": 29,
             "tipo": "texto",
             "es": "¿Cuentas con un veterinario de confianza? ¿Cuál?",
             "en": "Do you have a trusted veterinarian? Which one?"
           },
           {
-            "n": 28,
+            "n": 30,
             "tipo": "sino",
             "es": "¿Estás dispuesto/a a cubrir emergencias médicas inesperadas?",
             "en": "Are you willing to cover unexpected medical emergencies?"
           },
           {
-            "n": 29,
+            "n": 31,
             "tipo": "largo",
             "es": "¿Tienes un plan en caso de gastos veterinarios mayores?",
             "en": "Do you have a plan in case of major veterinary expenses?"
@@ -228,55 +242,55 @@
         "en": "Responsibility and commitment",
         "preguntas": [
           {
-            "n": 30,
+            "n": 32,
             "tipo": "largo",
             "es": "¿Por qué quieres adoptar?",
             "en": "Why do you want to adopt?"
           },
           {
-            "n": 31,
+            "n": 33,
             "tipo": "largo",
             "es": "¿Dónde estará la mascota durante el día y la noche?",
             "en": "Where will the pet stay during the day and at night?"
           },
           {
-            "n": 32,
+            "n": 34,
             "tipo": "texto",
             "es": "¿Cuántas horas al día pasará sola?",
             "en": "How many hours a day will the pet be alone?"
           },
           {
-            "n": 33,
+            "n": 35,
             "tipo": "largo",
             "es": "¿Qué harás con tu mascota si tienes que mudarte, cambiar de trabajo o viajar a otra ciudad?",
             "en": "What will you do with your pet if you have to move, change jobs or travel to another city?"
           },
           {
-            "n": 34,
+            "n": 36,
             "tipo": "largo",
             "es": "¿Qué harás con tu mascota si hay algún cambio en tu familia (divorcio, nuevo bebé…)?",
             "en": "What will you do with your pet if there is a change in your family (divorce, new baby…)?"
           },
           {
-            "n": 35,
+            "n": 37,
             "tipo": "largo",
             "es": "¿Tienes un plan en caso de vacaciones o viajes de trabajo? ¿Qué harás con la mascota?",
             "en": "Do you have a plan for vacations or business trips? What will you do with the pet?"
           },
           {
-            "n": 36,
+            "n": 38,
             "tipo": "largo",
             "es": "¿Qué harías si tu mascota se enferma o tiene un accidente?",
             "en": "What would you do if your pet gets sick or has an accident?"
           },
           {
-            "n": 37,
+            "n": 39,
             "tipo": "sino",
             "es": "¿Estás dispuesto/a a esterilizarlo/a (si aún no lo está) y mantener sus vacunas al día?",
             "en": "Are you willing to spay/neuter the pet (if not already done) and keep its vaccines up to date?"
           },
           {
-            "n": 38,
+            "n": 40,
             "tipo": "sino",
             "es": "¿Aceptas visitas o seguimiento después de la adopción? ¿Aceptas mandar fotos y videos regularmente?",
             "en": "Do you accept visits or follow-up after the adoption? Do you agree to send photos and videos regularly?"
@@ -289,19 +303,19 @@
         "en": "Personal reflection",
         "preguntas": [
           {
-            "n": 39,
+            "n": 41,
             "tipo": "largo",
             "es": "¿Qué significa para ti tener un perro?",
             "en": "What does having a dog mean to you?"
           },
           {
-            "n": 40,
+            "n": 42,
             "tipo": "largo",
             "es": "¿Qué cambios estás dispuesto/a a hacer en tu rutina por su bienestar?",
             "en": "What changes are you willing to make to your routine for the dog's well-being?"
           },
           {
-            "n": 41,
+            "n": 43,
             "tipo": "largo",
             "es": "¿Quién cuidará al perro si tú no puedes hacerlo temporalmente?",
             "en": "Who will take care of the dog if you temporarily cannot?"
@@ -314,19 +328,19 @@
         "en": "Final agreement",
         "preguntas": [
           {
-            "n": 42,
+            "n": 44,
             "tipo": "sino",
             "es": "¿Entiendes que la adopción es un compromiso de muchos años (10-15 o más)?",
             "en": "Do you understand that adoption is a commitment of many years (10-15 or more)?"
           },
           {
-            "n": 43,
+            "n": 45,
             "tipo": "sino",
             "es": "¿Te comprometes a NO regalar, vender o abandonar a la mascota bajo ninguna circunstancia?",
             "en": "Do you commit to NEVER give away, sell or abandon the pet under any circumstances?"
           },
           {
-            "n": 44,
+            "n": 46,
             "tipo": "sino",
             "es": "En caso de algún problema con la mascota, ¿te comprometes a ponerte en contacto con nosotros para ver cómo podemos apoyarte?",
             "en": "If there is ever a problem with the pet, do you commit to contacting us so we can see how to support you?"
@@ -462,30 +476,44 @@
           },
           {
             "n": 17,
+            "tipo": "sino",
+            "opcional": true,
+            "es": "Si ya tienes mascota(s), ¿está(n) esterilizada(s)?",
+            "en": "If you already have pets, are they spayed/neutered?"
+          },
+          {
+            "n": 18,
+            "tipo": "sino",
+            "opcional": true,
+            "es": "Si ya tienes mascota(s), ¿está(n) vacunada(s) y al día con sus vacunas?",
+            "en": "If you already have pets, are they vaccinated and up to date on their vaccines?"
+          },
+          {
+            "n": 19,
             "tipo": "largo",
             "es": "Menciona algunas enfermedades exclusivas de los felinos y cuéntanos cómo puedes evitar que tu gato se contagie.",
             "en": "Name some diseases that only affect felines and tell us how you can prevent your cat from catching them."
           },
           {
-            "n": 18,
+            "n": 20,
             "tipo": "largo",
             "es": "¿Conoces los gastos aproximados de una mascota (alimento, vacunas, desparasitación, veterinario)?",
             "en": "Do you know the approximate costs of a pet (food, vaccines, deworming, vet)?"
           },
           {
-            "n": 19,
+            "n": 21,
             "tipo": "largo",
             "es": "¿Qué tipo de alimentación consideras adecuada? ¿De qué marca?",
             "en": "What kind of food do you consider appropriate? Which brand?"
           },
           {
-            "n": 20,
+            "n": 22,
             "tipo": "largo",
             "es": "¿Dónde irá al baño?",
             "en": "Where will the cat go to the toilet?"
           },
           {
-            "n": 21,
+            "n": 23,
             "tipo": "largo",
             "es": "¿Dónde dormirá?",
             "en": "Where will the cat sleep?"
@@ -498,19 +526,19 @@
         "en": "Health and care",
         "preguntas": [
           {
-            "n": 22,
+            "n": 24,
             "tipo": "texto",
             "es": "¿Cuentas con un veterinario de confianza? ¿Cuál?",
             "en": "Do you have a trusted veterinarian? Which one?"
           },
           {
-            "n": 23,
+            "n": 25,
             "tipo": "sino",
             "es": "¿Estás dispuesto/a a cubrir emergencias médicas inesperadas?",
             "en": "Are you willing to cover unexpected medical emergencies?"
           },
           {
-            "n": 24,
+            "n": 26,
             "tipo": "largo",
             "es": "¿Tienes un plan en caso de gastos veterinarios mayores?",
             "en": "Do you have a plan in case of major veterinary expenses?"
@@ -523,43 +551,43 @@
         "en": "Responsibility and commitment",
         "preguntas": [
           {
-            "n": 25,
+            "n": 27,
             "tipo": "largo",
             "es": "¿Por qué quieres adoptar?",
             "en": "Why do you want to adopt?"
           },
           {
-            "n": 26,
+            "n": 28,
             "tipo": "largo",
             "es": "¿Dónde estará la mascota durante el día y la noche?",
             "en": "Where will the pet stay during the day and at night?"
           },
           {
-            "n": 27,
+            "n": 29,
             "tipo": "texto",
             "es": "¿Cuántas horas al día pasará sola?",
             "en": "How many hours a day will the pet be alone?"
           },
           {
-            "n": 28,
+            "n": 30,
             "tipo": "largo",
             "es": "¿En qué parte de la casa estará mientras esté sola?",
             "en": "Which part of the home will it be in while it is alone?"
           },
           {
-            "n": 29,
+            "n": 31,
             "tipo": "largo",
             "es": "¿Qué harás con tu mascota si tienes que mudarte, cambiar de trabajo o viajar?",
             "en": "What will you do with your pet if you have to move, change jobs or travel?"
           },
           {
-            "n": 30,
+            "n": 32,
             "tipo": "largo",
             "es": "¿Qué harás con tu mascota en caso de que te separes de tu pareja?",
             "en": "What will you do with your pet if you and your partner separate?"
           },
           {
-            "n": 31,
+            "n": 33,
             "tipo": "sino",
             "es": "¿Estás de acuerdo en que el gato NUNCA saldrá a la calle?",
             "en": "Do you agree that the cat will NEVER go outside onto the street?"
@@ -572,31 +600,31 @@
         "en": "What we ask of you",
         "preguntas": [
           {
-            "n": 32,
+            "n": 34,
             "tipo": "sino",
             "es": "¿Te comprometes a mandarnos por WhatsApp fotos y videos del hogar donde vivirá la mascota?",
             "en": "Do you commit to sending us photos and videos of the home where the pet will live, on WhatsApp?"
           },
           {
-            "n": 33,
+            "n": 35,
             "tipo": "sino",
             "es": "¿Te comprometes a tener todo lo necesario para recibir al gatito (arenero, arena, alimento, comederos, transportadora y juguetes) y a mandarnos una foto de todo esto antes de la entrega?",
             "en": "Do you commit to having everything needed to welcome the kitten (litter box, litter, food, bowls, carrier and toys) and to sending us a photo of it all before the handover?"
           },
           {
-            "n": 34,
+            "n": 36,
             "tipo": "sino",
             "es": "¿Te comprometes a mandarnos foto del carnet con sus vacunas, conforme les corresponda?",
             "en": "Do you commit to sending us a photo of its vaccination card as each vaccine falls due?"
           },
           {
-            "n": 35,
+            "n": 37,
             "tipo": "sino",
             "es": "¿Te comprometes a darnos un reporte mensual del estado de salud del gatito, por WhatsApp o Messenger, durante los primeros 6 meses?",
             "en": "Do you commit to giving us a monthly report on the kitten's health, on WhatsApp or Messenger, for the first 6 months?"
           },
           {
-            "n": 36,
+            "n": 38,
             "tipo": "sino",
             "es": "Sabemos que eres una persona responsable y que vas a considerar a la mascota parte de la familia. Aun así, en caso de cualquier emergencia, ¿te comprometes a ponerte en contacto con nosotros para ver si podemos apoyarte o, en último caso, recibirla de vuelta?",
             "en": "We know you are a responsible person and will treat the pet as part of the family. Even so, in case of any emergency, do you commit to contacting us so we can see whether we can support you or, as a last resort, take the pet back?"
@@ -705,17 +733,31 @@
           {
             "n": 13,
             "tipo": "largo",
-            "es": "¿Actualmente tienes otras mascotas en casa? (Especifica especie, raza, edad, temperamento y si están esterilizadas y con vacunas al día)",
-            "en": "Do you currently have other pets at home? (Please give species, breed, age, temperament, and whether they are spayed/neutered and up to date on vaccines)"
+            "es": "¿Actualmente tienes otras mascotas en casa? (Especifica especie, raza, edad y temperamento)",
+            "en": "Do you currently have other pets at home? (Please give species, breed, age and temperament)"
           },
           {
             "n": 14,
+            "tipo": "sino",
+            "opcional": true,
+            "es": "Si ya tienes mascota(s), ¿está(n) esterilizada(s)?",
+            "en": "If you already have pets, are they spayed/neutered?"
+          },
+          {
+            "n": 15,
+            "tipo": "sino",
+            "opcional": true,
+            "es": "Si ya tienes mascota(s), ¿está(n) vacunada(s) y al día con sus vacunas?",
+            "en": "If you already have pets, are they vaccinated and up to date on their vaccines?"
+          },
+          {
+            "n": 16,
             "tipo": "largo",
             "es": "¿Tus mascotas actuales son sociables y aceptan de buena manera que otros animales entren a su territorio?",
             "en": "Are your current pets sociable, and do they accept other animals coming into their territory well?"
           },
           {
-            "n": 15,
+            "n": 17,
             "tipo": "sino",
             "es": "¿Cuentas con un espacio independiente o habitación donde puedas aislar o separar al animal temporal si fuera necesario? (Por ejemplo: por un tema de salud, celo o durante los primeros días de adaptación)",
             "en": "Do you have a separate space or room where you can isolate the foster animal if needed? (For example: for health reasons, heat, or during the first days of adjustment)"
@@ -728,7 +770,7 @@
         "en": "Limits, behavior and the animal's profile",
         "preguntas": [
           {
-            "n": 16,
+            "n": 18,
             "tipo": "multi",
             "es": "¿Qué comportamientos estás dispuesto/a a tolerar y trabajar con paciencia durante el periodo de adaptación? (Marca todas las opciones con las que te sientas cómodo/a)",
             "en": "Which behaviors are you willing to tolerate and work on patiently during the adjustment period? (Tick all the options you feel comfortable with)",
@@ -765,7 +807,7 @@
             "opcional": true
           },
           {
-            "n": 17,
+            "n": 19,
             "tipo": "largo",
             "es": "¿Existe algún comportamiento o situación que definitivamente NO puedas o no quieras manejar en tu hogar?",
             "en": "Is there any behavior or situation that you definitely CANNOT or do not want to handle in your home?"
@@ -778,25 +820,25 @@
         "en": "Time, exercise and daily routine",
         "preguntas": [
           {
-            "n": 18,
+            "n": 20,
             "tipo": "texto",
             "es": "¿Cuántas horas al día, aproximadamente, pasará el animal solo en casa?",
             "en": "Approximately how many hours a day will the animal be alone at home?"
           },
           {
-            "n": 19,
+            "n": 21,
             "tipo": "largo",
             "es": "En el caso de los perros, ¿cuántas veces al día planeas pasearlo y cuánto durará cada paseo aproximadamente?",
             "en": "For dogs, how many times a day do you plan to walk them, and roughly how long will each walk last?"
           },
           {
-            "n": 20,
+            "n": 22,
             "tipo": "largo",
             "es": "¿Quién o quiénes serán los responsables principales de proporcionarle los paseos, la limpieza y los cuidados diarios?",
             "en": "Who will be mainly responsible for the walks, cleaning and daily care?"
           },
           {
-            "n": 21,
+            "n": 23,
             "tipo": "largo",
             "es": "¿Qué medidas tomarías si el animal muestra conductas destructivas por estrés o ansiedad durante los primeros días de adaptación?",
             "en": "What would you do if the animal shows destructive behavior due to stress or anxiety during the first days of adjustment?"
@@ -809,7 +851,7 @@
         "en": "Schedules, fostering options and availability",
         "preguntas": [
           {
-            "n": 22,
+            "n": 24,
             "tipo": "multi",
             "es": "¿En qué modalidad o modalidades de hogar temporal te gustaría apoyarnos? (Puedes marcar más de una opción)",
             "en": "Which fostering option(s) would you like to help us with? (You may tick more than one)",
@@ -829,7 +871,7 @@
             ]
           },
           {
-            "n": 23,
+            "n": 25,
             "tipo": "sino",
             "es": "Flexibilidad en las fechas (muy importante para la Opción A de viaje internacional): a veces los vuelos comerciales, las condiciones climáticas o los trámites gubernamentales pueden retrasarse unos días por causas ajenas a la asociación. ¿Tendrías flexibilidad de extender el cuidado unos días adicionales si fuera totalmente necesario? Si tienes una fecha límite estricta e inamovible en la que debas entregar al animal (viajes familiares, motivos laborales, mudanzas, etc.), indícala en el comentario: fecha exacta o periodo máximo disponible.",
             "en": "Flexibility with dates (very important for Option A, international travel): sometimes commercial flights, weather or government paperwork can be delayed by a few days for reasons beyond the association's control. Would you be flexible enough to extend the care by a few extra days if absolutely necessary? If you have a strict, non-negotiable deadline by which you must hand the animal over (family trips, work reasons, moving, etc.), please give it in the comment: exact date or latest available period.",
@@ -846,25 +888,25 @@
         "en": "Logistics, visits and the adoption process",
         "preguntas": [
           {
-            "n": 24,
+            "n": 26,
             "tipo": "sino",
             "es": "Para los animales en adopción local (Opción B): ¿estás de acuerdo en recibir visitas en tu hogar de posibles adoptantes interesados, siempre bajo previa coordinación con el equipo de la asociación?",
             "en": "For animals up for local adoption (Option B): do you agree to receive visits at your home from potential adopters, always coordinated beforehand with the association's team?"
           },
           {
-            "n": 25,
+            "n": 27,
             "tipo": "sino",
             "es": "¿Estás dispuesto/a a tomar y enviarnos fotos y videos cortos, y a darnos actualizaciones periódicas de su comportamiento? (Esto es vital para difundir al animal en redes sociales y agilizar su adopción)",
             "en": "Are you willing to take photos and short videos and send them to us, and to give us regular updates on its behavior? (This is vital to promote the animal on social media and speed up its adoption)"
           },
           {
-            "n": 26,
+            "n": 28,
             "tipo": "sino",
             "es": "Sabemos perfectamente que es muy fácil encariñarse. ¿Te sientes preparado/a emocionalmente para dejar ir al animal con alegría cuando llegue el momento de viajar o ser entregado a su familia definitiva?",
             "en": "We know very well that it is easy to get attached. Do you feel emotionally ready to let the animal go happily when the time comes for it to travel or be handed over to its forever family?"
           },
           {
-            "n": 27,
+            "n": 29,
             "tipo": "sino",
             "es": "En caso de que durante el cuidado decidas que deseas adoptar formal y definitivamente a tu protegido temporal, ¿entiendes y aceptas que debes avisar de inmediato a la asociación y realizar el proceso de adopción regular? (Nota: excepto los perros previstos para viaje internacional, ya que para ellos no hay posibilidad de adopción local con el foster debido a que ya tienen una familia adoptiva esperándolos en Canadá)",
             "en": "If, while fostering, you decide that you want to formally and permanently adopt your foster animal, do you understand and accept that you must tell the association right away and go through the regular adoption process? (Note: except for dogs planned for international travel, since a local adoption by the foster is not possible for them: they already have an adoptive family waiting in Canada)"
@@ -877,25 +919,25 @@
         "en": "Health, care and giving medication",
         "preguntas": [
           {
-            "n": 28,
+            "n": 30,
             "tipo": "sino",
             "es": "¿Cuentas con la total responsabilidad, compromiso y disponibilidad de tiempo para administrar puntualmente los medicamentos o tratamientos indicados por el veterinario según el esquema del animal?",
             "en": "Do you have the full responsibility, commitment and time to give the medications or treatments prescribed by the vet on schedule, according to the animal's plan?"
           },
           {
-            "n": 29,
+            "n": 31,
             "tipo": "sino",
             "es": "¿Cuentas con disponibilidad de tiempo, medio de transporte o facilidad de traslado para llevar al animal a la clínica de la asociación en caso de citas programadas o alguna emergencia médica?",
             "en": "Do you have the time, a means of transport or an easy way to take the animal to the association's clinic for scheduled appointments or a medical emergency?"
           },
           {
-            "n": 30,
+            "n": 32,
             "tipo": "sino",
             "es": "¿Tienes un plan de apoyo con algún familiar, vecino o amigo de confianza en caso de que tú sufras un imprevisto, enfermedad o viaje urgente y necesites que alguien atienda al animal temporal por ti?",
             "en": "Do you have a backup plan with a trusted relative, neighbor or friend in case something unexpected happens, you fall ill or you have to travel urgently, and you need someone to look after the foster animal for you?"
           },
           {
-            "n": 31,
+            "n": 33,
             "tipo": "sino",
             "es": "¿Entiendes y estás de acuerdo en que cualquier tratamiento médico, cambio de alimentación o decisión de salud debe ser estrictamente aprobada y coordinada de manera previa por la asociación?",
             "en": "Do you understand and agree that any medical treatment, change in diet or health decision must be strictly approved and coordinated beforehand with the association?"
@@ -908,19 +950,19 @@
         "en": "Commitment and final safety agreements",
         "preguntas": [
           {
-            "n": 32,
+            "n": 34,
             "tipo": "sino",
             "es": "¿Te comprometes formalmente a mantener al perro SIEMPRE con su correa bien sujeta durante los paseos en la calle y a NO soltarlo bajo ninguna circunstancia (ni en parques abiertos) para prevenir pérdidas o accidentes?",
             "en": "Do you formally commit to ALWAYS keeping the dog securely on its leash during walks and NOT letting it off under any circumstances (not even in open parks), to prevent loss or accidents?"
           },
           {
-            "n": 33,
+            "n": 35,
             "tipo": "sino",
             "es": "En caso de que surja una situación extrema de fuerza mayor por la cual ya no puedas mantener al animal bajo tu cuidado, ¿te comprometes a devolverlo única y exclusivamente a la asociación y jamás entregarlo a terceros, familiares o desconocidos?",
             "en": "If an extreme situation beyond your control means you can no longer keep the animal in your care, do you commit to returning it solely and exclusively to the association and never handing it over to third parties, relatives or strangers?"
           },
           {
-            "n": 34,
+            "n": 36,
             "tipo": "sino",
             "es": "¿Aceptas que la asociación realice visitas de seguimiento o llamadas periódicas para conocer el estado y evolución del animal en tu hogar?",
             "en": "Do you accept that the association may make follow-up visits or periodic calls to check on the animal's condition and progress in your home?"
