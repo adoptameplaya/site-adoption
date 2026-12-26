@@ -7,7 +7,7 @@
   "sexo": "hembra",
   "peso_kg": 23,
   "tamano": "mediano",
-  "energia": "media",
+  "energia": "alta",
   "fotos": [
     "/img/animales/candelaria-9u7a5.jpg",
     "/img/animales/candelaria-f1vuq.jpg",
@@ -21,19 +21,25 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
-    "historia": "Pronto más información",
+    "resumen": "Soy una perra sociable con todos, equilibrada llena de energía y amorosa",
+    "historia": "Candelaria fue abandonada, pero eso no le quitó las ganas de amar, confiar y disfrutar de la vida. Es una perrita maravillosa con una energía increíble; es sociable con otros perros y está llena de alegría. Se merece una familia definitiva.",
     "caracter": [
       "Juguetona",
-      "Cariñosa"
+      "Cariñosa",
+      "Activa",
+      "Sociable",
+      "Amistosa"
     ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon",
+    "resumen": "I am a dog who is sociable with everyone, well-balanced, full of energy, and affectionate.",
+    "historia": "Candelaria was abandoned, but that didn’t take away her desire to love, trust, and enjoy life. She is a fabulous little dog with incredible energy; she is sociable with other dogs and full of joy. She deserves a forever family.",
     "caracter": [
       "Playful",
-      "Affectionate"
+      "Affectionate",
+      "Active",
+      "Sociable",
+      "Friendly"
     ]
   }
 }
