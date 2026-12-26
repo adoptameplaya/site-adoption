@@ -2,7 +2,7 @@
   "orden": 999,
   "id": "felix",
   "nombre": "FELIX",
-  "edad": null,
+  "edad": 3,
   "edad_unidad": "anos",
   "sexo": "macho",
   "edad_texto": {
@@ -10,11 +10,14 @@
     "en": "1.5 years"
   },
   "peso_kg": 17,
-  "tamano": "",
-  "energia": "",
-  "fotos": [],
+  "tamano": "mediano",
+  "energia": "media",
+  "fotos": [
+    "/img/animales/felix-r4xf9.jpg",
+    "/img/animales/felix-ueujc.jpg",
+    "/img/animales/felix-uhkvh.jpg"
+  ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
