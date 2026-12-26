@@ -9,14 +9,13 @@
   "tamano": "grande",
   "energia": "alta",
   "fotos": [
+    "/img/animales/isis-anv68.jpg",
     "/img/animales/isis-0aa23.jpg",
-    "/img/animales/isis-7e5c2.jpg",
-    "/img/animales/isis-knjlq.jpg",
-    "/img/animales/isis-a0x6k.jpg",
     "/img/animales/isis-dd3t1.jpg",
-    "/img/animales/isis-anv68.jpg"
+    "/img/animales/isis-7e5c2.jpg",
+    "/img/animales/isis-a0x6k.jpg"
   ],
-  "urgente": false,
+  "urgente": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
