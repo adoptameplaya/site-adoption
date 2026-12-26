@@ -10,8 +10,8 @@
   "energia": "alta",
   "fotos": [
     "/img/animales/totol-nt946.jpg",
-    "/img/animales/totol-t7rhj.jpg",
-    "/img/animales/totol-sfm72.jpg"
+    "/img/animales/totol-sfm72.jpg",
+    "/img/animales/totol-t7rhj.jpg"
   ],
   "urgente": false,
   "esterilizado": true,
@@ -20,12 +20,25 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
-    "historia": "Pronto más información",
-    "caracter": []
+    "resumen": "Quiero una familia con quien salir a descubrir el mundo, correr, caminar y sentirme amado",
+    "historia": "Fue rescatado de una situación de maltrato, en la que no recibía los cuidados básicos. Hoy está sano, lleno de energía y listo para comenzar una nueva vida con a una familia que lo quiera y respete su naturaleza activa.",
+    "caracter": [
+      "Noble",
+      "Activo",
+      "Cariñoso",
+      "Curioso",
+      "Educado , Limpio"
+    ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon"
+    "resumen": "I want a family with whom I can go out to discover the world, walk, run, and feel loved.",
+    "historia": "He was rescued from an abusive situation, where he did not receive basic care. Today, he is healthy, full of energy, and ready to begin a new life with a family that will love him and respect his active nature.",
+    "caracter": [
+      "Noble",
+      "Active",
+      "Affectionate",
+      "Curious",
+      "well behaved , clean "
+    ]
   }
 }
