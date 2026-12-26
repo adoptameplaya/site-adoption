@@ -13,10 +13,9 @@
     "/img/animales/lulu-2dk8p.jpg",
     "/img/animales/lulu-xrfm3.jpg",
     "/img/animales/lulu-nldgd.jpg",
-    "/img/animales/lulu-gdqxb.jpg",
-    "/img/animales/lulu-z0oat.jpg"
+    "/img/animales/lulu-gdqxb.jpg"
   ],
-  "urgente": false,
+  "urgente": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
