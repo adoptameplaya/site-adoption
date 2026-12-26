@@ -16,19 +16,32 @@
     "/img/animales/bagheera-71glu.jpg",
     "/img/animales/bagheera-mx65i.jpg"
   ],
-  "urgente": false,
+  "urgente": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
-    "historia": "Pronto más información",
-    "caracter": []
+    "resumen": "Tras tanto sufrimiento, mi mayor deseo es tener una familia que me quiera para siempre.",
+    "historia": "Baguera sufrió maltrato y vivió en confinamiento, hasta tal punto que su historia llegó a aparecer en televisión. Ahora, totalmente recuperada, es una perra fuerte y alegre, llena de vida, que merece una segunda oportunidad.",
+    "caracter": [
+      "Cariñosa",
+      "Enérgica",
+      "Activa",
+      "Valiente",
+      "Inteligente"
+    ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon"
+    "resumen": "After so much suffering, my greatest wish is to have a family that will love me forever.",
+    "historia": "Baguera suffered mistreatment and lived in confinement—to such an extent that her story even appeared on television. Now fully recovered, she is a strong, cheerful dog, full of life, who deserves a second chance.",
+    "caracter": [
+      "Affectionate",
+      "Energetic",
+      "Active",
+      "Brave",
+      "Smart"
+    ]
   }
 }
