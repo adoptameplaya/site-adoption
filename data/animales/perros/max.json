@@ -9,14 +9,13 @@
   "tamano": "mediano",
   "energia": "media",
   "fotos": [
+    "/img/animales/max-alrr1.jpg",
     "/img/animales/max-qotzh.jpg",
-    "/img/animales/max-g3asm.jpg",
     "/img/animales/max-p7ab4.jpg",
-    "/img/animales/max-fmx9s.jpg",
     "/img/animales/max-1nl1u.jpg",
-    "/img/animales/max-alrr1.jpg"
+    "/img/animales/max-fmx9s.jpg"
   ],
-  "urgente": false,
+  "urgente": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
