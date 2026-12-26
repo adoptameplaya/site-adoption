@@ -23,12 +23,23 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
-    "historia": "Pronto más información",
-    "caracter": []
+    "resumen": "Harry es un abrasador profesional , es super amoroso, le encanta caminar olfatear y descubrir el mundo",
+    "historia": "Fui encontrado en la playa donde deambulaba solo y abandonado. Estoy acostumbrado a la libertad, a correr y explorar, y hoy espero una oportunidad para volver a ser feliz en un hogar",
+    "caracter": [
+      "Cariñoso",
+      "Amistoso",
+      "educado y limpio",
+      "Inteligente"
+    ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon"
+    "resumen": "Harry is a professional cuddler; he is super affectionate and loves to go for walks, sniff around, and discover the world.",
+    "historia": "I was found on the beach, where I was wandering alone and abandoned. I am used to freedom—to running and exploring—and today I am hoping for a chance to be happy once again in a home.",
+    "caracter": [
+      "Affectionate",
+      "Friendly",
+      "well behaved y clean ",
+      "Smart"
+    ]
   }
 }
