@@ -20,12 +20,23 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
-    "historia": "Pronto más información",
-    "caracter": []
+    "resumen": "Soy un perro fuerte con gana de correr , cariñoso y energético",
+    "historia": "Fue rescatado junto a su hermana, en condiciones muy difíciles: desnutrido y lleno de garrapatas , Hoy ya esta sano, fuerte y listo para ser amado",
+    "caracter": [
+      "Juguetón",
+      "Cariñoso",
+      "Enérgico",
+      "Valiente"
+    ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon"
+    "resumen": "I am a strong dog who loves to run; I am affectionate and energetic.",
+    "historia": "He was rescued along with his sister under very difficult conditions: malnourished and covered in ticks. Today, he is healthy, strong, and ready to be loved.",
+    "caracter": [
+      "Playful",
+      "Affectionate",
+      "Energetic",
+      "Brave"
+    ]
   }
 }
