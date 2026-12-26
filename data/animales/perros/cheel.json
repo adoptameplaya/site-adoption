@@ -21,12 +21,23 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
-    "historia": "Pronto más información",
-    "caracter": []
+    "resumen": "Como lo dice mi nombre estoy muy \"Cheel\" ;) soy tranquilo , cariñoso y educado",
+    "historia": "Cheel fue encontrado en muy malas condiciones en la calle. Leeva muchos anos esperando una oportunidad de ser adoptado. Es un perro hermoso con unos ojos increíbles , noble y lleno de amor, que merece por fin un hogar donde lo quieran para siempre",
+    "caracter": [
+      "Cariñoso",
+      "Tranquilo",
+      "Dulce",
+      "Obediente"
+    ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon"
+    "resumen": "As my name suggests, I’m very \"chill\" ;) — I’m calm, affectionate, and well-mannered.",
+    "historia": "Cheel was found on the street in very poor condition. He has been waiting for years for a chance to be adopted. He is a beautiful dog with incredible eyes—gentle and full of love—who finally deserves a home where he will be loved forever.",
+    "caracter": [
+      "Affectionate",
+      "Calm",
+      "Sweet",
+      "Obedient"
+    ]
   }
 }
