@@ -20,12 +20,25 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
+    "resumen": "Soy un perrito muy dulce , me encanta los niños, los paseos y los cariños",
     "historia": "Pronto más información",
-    "caracter": []
+    "caracter": [
+      "Tranquilo",
+      "Cariñoso",
+      "Noble",
+      "Educado",
+      "Sociable"
+    ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon"
+    "resumen": "I am a very sweet little dog; I love children, walks, and affection.",
+    "historia": "More information coming soon",
+    "caracter": [
+      "Calm",
+      "Affectionate",
+      "Noble",
+      "well behaved",
+      "Sociable"
+    ]
   }
 }
