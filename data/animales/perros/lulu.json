@@ -23,12 +23,25 @@
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "Pronto más información",
+    "resumen": "Fue encontrada atropellada, en los huesos y desnutrida, victima de abandono. Hoy estoy fuerte, sana y con un corazón enorme lleno de amor para dar",
     "historia": "Pronto más información",
-    "caracter": []
+    "caracter": [
+      "Dulce",
+      "Sociable",
+      "Mimosa",
+      "Amistosa",
+      "Inteligente"
+    ]
   },
   "en": {
-    "resumen": "More information coming soon",
-    "historia": "More information coming soon"
+    "resumen": "She was found having been struck by a vehicle—emaciated and malnourished—a victim of abandonment. Today, she is strong, healthy, and has a huge heart full of love to give.",
+    "historia": "More information coming soon",
+    "caracter": [
+      "Sweet",
+      "Sociable",
+      "Cuddly",
+      "Friendly",
+      "Smart"
+    ]
   }
 }
