@@ -12,11 +12,10 @@
     "/img/animales/camilo-gwel5.jpg",
     "/img/animales/camilo-2oeip.jpg",
     "/img/animales/camilo-p7pcn.jpg",
-    "/img/animales/camilo-5iuvh.jpg",
     "/img/animales/camilo-a5wyv.jpg",
     "/img/animales/camilo-2tshu.jpg"
   ],
-  "urgente": false,
+  "urgente": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
