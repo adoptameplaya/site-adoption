@@ -11,12 +11,11 @@
   "fotos": [
     "/img/animales/coffee-s16v6.jpg",
     "/img/animales/coffee-chpw9.jpg",
-    "/img/animales/coffee-rzwpa.jpg",
     "/img/animales/coffee-x22e0.jpg",
     "/img/animales/coffee-7cobq.jpg",
     "/img/animales/coffee-3uteu.jpg"
   ],
-  "urgente": false,
+  "urgente": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
