@@ -2,12 +2,12 @@
   "orden": 999,
   "id": "choco",
   "nombre": "CHOCO",
-  "edad": null,
+  "edad": 1,
   "edad_unidad": "anos",
-  "sexo": "",
-  "peso_kg": 0,
-  "tamano": "",
-  "energia": "",
+  "sexo": "macho",
+  "peso_kg": 13,
+  "tamano": "mediano",
+  "energia": "media",
   "fotos": [
     "/img/animales/choco-sw932.jpg",
     "/img/animales/choco-23f3u.jpg",
@@ -15,16 +15,18 @@
     "/img/animales/choco-bf4mu.jpg"
   ],
   "urgente": false,
-  "borrador": true,
   "esterilizado": true,
   "vacunado": true,
   "desparasitado": true,
   "cartilla": true,
   "microchip": false,
   "es": {
-    "resumen": "",
-    "historia": "",
+    "resumen": "Pronto más información",
+    "historia": "Pronto más información",
     "caracter": []
   },
-  "en": {}
+  "en": {
+    "resumen": "More information coming soon",
+    "historia": "More information coming soon"
+  }
 }
